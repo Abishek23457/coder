@@ -1,0 +1,21 @@
+/* Sunset Orange Theme - Warm oranges and reds like a sunset */
+@layer base {
+  :root {
+    /* Base colors */
+    --background: 30 100% 97%;
+    --foreground: 224 71.4% 4.1%;
+
+    /* Primary brand colors */
+    --primary: 25 100% 55%;
+    --primary-foreground: 210 20% 98%;
+    --primary-glow: 15 100% 65%;
+
+    /* Gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(var(--primary)), hsl(var(--primary-glow)));
+    --gradient-hero: linear-gradient(135deg, hsl(25 100% 55%), hsl(350 100% 60%));
+    --gradient-card: linear-gradient(145deg, hsl(30 100% 98%), hsl(25 60% 95%));
+    
+    /* Ring color */
+    --ring: 25 100% 55%;
+  }
+}

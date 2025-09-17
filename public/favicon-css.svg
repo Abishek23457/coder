@@ -1,0 +1,54 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background with gradient -->
+  <defs>
+    <linearGradient id="backgroundGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#FF8C00;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#FF4500;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="craneGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#FFD700;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#FFA500;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Rounded square background -->
+  <rect width="64" height="64" rx="12" ry="12" fill="url(#backgroundGradient)"/>
+  
+  <!-- Crane vertical support (lattice structure) -->
+  <g fill="url(#craneGradient)" stroke="#B8860B" stroke-width="0.5">
+    <!-- Main vertical beam -->
+    <rect x="12" y="20" width="4" height="32" rx="2"/>
+    
+    <!-- Lattice diagonal lines -->
+    <line x1="12" y1="24" x2="16" y2="28" stroke-width="1"/>
+    <line x1="12" y1="28" x2="16" y2="32" stroke-width="1"/>
+    <line x1="12" y1="32" x2="16" y2="36" stroke-width="1"/>
+    <line x1="12" y1="36" x2="16" y2="40" stroke-width="1"/>
+    <line x1="12" y1="40" x2="16" y2="44" stroke-width="1"/>
+    
+    <!-- Horizontal lattice lines -->
+    <line x1="10" y1="26" x2="18" y2="26" stroke-width="1"/>
+    <line x1="10" y1="30" x2="18" y2="30" stroke-width="1"/>
+    <line x1="10" y1="34" x2="18" y2="34" stroke-width="1"/>
+    <line x1="10" y1="38" x2="18" y2="38" stroke-width="1"/>
+    <line x1="10" y1="42" x2="18" y2="42" stroke-width="1"/>
+  </g>
+  
+  <!-- Horizontal beam -->
+  <rect x="16" y="18" width="20" height="4" rx="2" fill="url(#craneGradient)" stroke="#B8860B" stroke-width="0.5"/>
+  
+  <!-- Hook/cable -->
+  <g fill="#2F2F2F" stroke="#1A1A1A" stroke-width="0.5">
+    <!-- Cable -->
+    <line x1="28" y1="20" x2="28" y2="32" stroke-width="2"/>
+    <!-- Hook -->
+    <path d="M 26 32 Q 28 34 30 32" stroke-width="2" fill="none"/>
+    <circle cx="30" cy="32" r="1" fill="#2F2F2F"/>
+  </g>
+  
+  <!-- Triangle being lifted -->
+  <path d="M 24 40 L 32 40 L 28 48 Z" fill="#FF4500" stroke="#CC3700" stroke-width="0.5"/>
+  
+  <!-- Base/ground -->
+  <rect x="8" y="50" width="48" height="2" rx="1" fill="#8B4513" opacity="0.7"/>
+</svg>

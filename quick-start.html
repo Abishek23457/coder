@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Code Learner - Quick Start</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            line-height: 1.6;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            min-height: 100vh;
+        }
+        .container {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 30px;
+            border-radius: 15px;
+            backdrop-filter: blur(10px);
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+        }
+        h1 {
+            text-align: center;
+            margin-bottom: 30px;
+            font-size: 2.5em;
+        }
+        .step {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 20px;
+            margin: 15px 0;
+            border-radius: 10px;
+            border-left: 4px solid #4CAF50;
+        }
+        .code {
+            background: rgba(0, 0, 0, 0.3);
+            padding: 10px;
+            border-radius: 5px;
+            font-family: 'Courier New', monospace;
+            margin: 10px 0;
+        }
+        .warning {
+            background: rgba(255, 193, 7, 0.2);
+            border-left-color: #FFC107;
+        }
+        .success {
+            background: rgba(76, 175, 80, 0.2);
+            border-left-color: #4CAF50;
+        }
+        .feature {
+            display: inline-block;
+            background: rgba(255, 255, 255, 0.2);
+            padding: 5px 10px;
+            margin: 5px;
+            border-radius: 20px;
+            font-size: 0.9em;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🚀 Code Learner</h1>
+        <p style="text-align: center; font-size: 1.2em; margin-bottom: 30px;">
+            A gamified platform for learning programming languages through interactive challenges
+        </p>
+
+        <div class="step">
+            <h3>📋 Prerequisites</h3>
+            <p>Make sure you have <strong>Node.js</strong> (version 16+) installed:</p>
+            <div class="code">node --version<br>npm --version</div>
+            <p>Download Node.js from: <a href="https://nodejs.org/" target="_blank" style="color: #FFD700;">https://nodejs.org/</a></p>
+        </div>
+
+        <div class="step">
+            <h3>⚡ Quick Start</h3>
+            <p><strong>Option 1:</strong> Double-click <code>start.bat</code> (Windows) or <code>start.sh</code> (Mac/Linux)</p>
+            <p><strong>Option 2:</strong> Open Command Prompt/Terminal and run:</p>
+            <div class="code">
+                npm install<br>
+                npm run dev
+            </div>
+        </div>
+
+        <div class="step warning">
+            <h3>⚠️ Common Issues (Windows)</h3>
+            <p><strong>PowerShell errors:</strong> Use <strong>Command Prompt (cmd)</strong> instead of PowerShell, or run:</p>
+            <div class="code">Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser</div>
+            <p><strong>Test script error:</strong> If you see "npm run" test errors, use these commands instead:</p>
+            <div class="code">npm run dev &nbsp;&nbsp;&nbsp;# Start the app<br>npm run help &nbsp;&nbsp;# Show available commands</div>
+        </div>
+
+        <div class="step success">
+            <h3>🎯 Access the Application</h3>
+            <p>Once the server starts, open your browser and go to:</p>
+            <div class="code" style="font-size: 1.2em; text-align: center;">
+                <a href="http://localhost:8080" target="_blank" style="color: #4CAF50; text-decoration: none;">
+                    http://localhost:8080
+                </a>
+            </div>
+        </div>
+
+        <div class="step">
+            <h3>✨ Features</h3>
+            <div style="text-align: center;">
+                <span class="feature">🎮 Gamified Learning</span>
+                <span class="feature">💻 Interactive Editor</span>
+                <span class="feature">🌟 Star Ratings</span>
+                <span class="feature">📱 Responsive Design</span>
+                <span class="feature">🔄 Real-time Testing</span>
+                <span class="feature">📚 Multi-Language</span>
+            </div>
+        </div>
+
+        <div class="step">
+            <h3>🛠️ Supported Languages</h3>
+            <ul style="columns: 2; column-gap: 30px;">
+                <li>HTML (15 levels)</li>
+                <li>CSS (18 levels)</li>
+                <li>JavaScript (25 levels)</li>
+                <li>Python (20 levels)</li>
+                <li>Java (22 levels)</li>
+                <li>React (16 levels)</li>
+            </ul>
+        </div>
+
+        <div class="step">
+            <h3>📖 Need Help?</h3>
+            <p>Check the <code>SETUP.md</code> file for detailed instructions and troubleshooting tips.</p>
+        </div>
+
+        <p style="text-align: center; margin-top: 30px; opacity: 0.8;">
+            Happy coding! Start your programming journey today. 🎓
+        </p>
+    </div>
+
+    <script>
+        // Auto-refresh to check if server is running
+        function checkServer() {
+            fetch('http://localhost:8080')
+                .then(() => {
+                    const link = document.querySelector('a[href="http://localhost:8080"]');
+                    if (link) {
+                        link.style.background = 'rgba(76, 175, 80, 0.3)';
+                        link.innerHTML = '🟢 Server is running - Click to open!';
+                    }
+                })
+                .catch(() => {
+                    // Server not running yet
+                });
+        }
+
+        // Check every 3 seconds
+        setInterval(checkServer, 3000);
+        checkServer();
+    </script>
+</body>
+</html>

@@ -1,0 +1,21 @@
+/* Forest Green Theme - Natural greens with earthy tones */
+@layer base {
+  :root {
+    /* Base colors */
+    --background: 120 60% 97%;
+    --foreground: 224 71.4% 4.1%;
+
+    /* Primary brand colors */
+    --primary: 140 70% 45%;
+    --primary-foreground: 210 20% 98%;
+    --primary-glow: 120 80% 55%;
+
+    /* Gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(var(--primary)), hsl(var(--primary-glow)));
+    --gradient-hero: linear-gradient(135deg, hsl(140 70% 45%), hsl(100 60% 50%));
+    --gradient-card: linear-gradient(145deg, hsl(120 60% 98%), hsl(140 40% 95%));
+    
+    /* Ring color */
+    --ring: 140 70% 45%;
+  }
+}
